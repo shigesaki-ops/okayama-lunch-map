@@ -1,4 +1,4 @@
-const CACHE = "okayama-lunch-map-v2";
+const CACHE = "okayama-lunch-map-v3";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (e) => {
