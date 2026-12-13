@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf3e0"/>
+      <stop offset="1" stop-color="#f7dfba"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4572e"/>
+      <stop offset="1" stop-color="#c23b1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- map roads -->
+  <g fill="none" stroke="#e3c491" stroke-width="26" stroke-linecap="round">
+    <path d="M-20 400 C120 360 200 420 330 380 C420 352 470 380 532 350"/>
+    <path d="M90 532 C110 420 70 330 120 230 C160 150 140 80 170 -20"/>
+    <path d="M532 150 C430 180 400 120 300 140 C210 158 170 110 90 130"/>
+  </g>
+  <g fill="none" stroke="#fff8ec" stroke-width="6" stroke-dasharray="22 18" stroke-linecap="round">
+    <path d="M-20 400 C120 360 200 420 330 380 C420 352 470 380 532 350"/>
+    <path d="M90 532 C110 420 70 330 120 230 C160 150 140 80 170 -20"/>
+  </g>
+  <!-- small green hills -->
+  <path d="M0 512 L0 452 C60 420 110 448 160 470 C210 492 250 512 300 512 Z" fill="#9dbb7a"/>
+  <path d="M512 512 L512 440 C460 414 410 446 366 472 C330 493 300 512 262 512 Z" fill="#86a965"/>
+  <!-- sun -->
+  <circle cx="424" cy="88" r="40" fill="#f2a541"/>
+  <!-- pin shadow -->
+  <ellipse cx="256" cy="442" rx="58" ry="14" fill="#000000" opacity="0.14"/>
+  <!-- map pin -->
+  <path d="M256 66c-84 0-146 62-146 142 0 104 146 232 146 232s146-128 146-232c0-80-62-142-146-142z" fill="url(#pin)"/>
+  <circle cx="256" cy="208" r="94" fill="#fff8ec"/>
+  <!-- plate -->
+  <circle cx="256" cy="208" r="66" fill="#ffffff" stroke="#e8ddd0" stroke-width="6"/>
+  <circle cx="256" cy="208" r="44" fill="none" stroke="#e8ddd0" stroke-width="5"/>
+  <!-- cloche dome -->
+  <path d="M218 224a38 38 0 0 1 76 0z" fill="#f2a541"/>
+  <rect x="210" y="224" width="92" height="9" rx="4.5" fill="#c23b1c"/>
+  <circle cx="256" cy="182" r="7" fill="#c23b1c"/>
+  <!-- steam -->
+  <g fill="none" stroke="#c9a86a" stroke-width="7" stroke-linecap="round">
+    <path d="M232 168c-6-10 6-14 0-24"/>
+    <path d="M256 164c-6-10 6-14 0-24"/>
+    <path d="M280 168c-6-10 6-14 0-24"/>
+  </g>
+</svg>
